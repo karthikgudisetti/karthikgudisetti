@@ -3,7 +3,7 @@
 <h3 align="center">B.Tech CSE Student | Java Developer | MERN Stack Learner | DSA Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00C4FF&center=true&vCenter=true&width=600&lines=Java+Developer;DSA+Enthusiast;MERN+Stack+Learner;Competitive+Programmer;Always+Learning+New+Things" />
+  <img src="https://raw.githubusercontent.com/karthikgudisetti/karthikgudisetti/output/snake.svg" alt="Contribution Snake" />
 </p>
 
 ---
